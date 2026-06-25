@@ -631,9 +631,9 @@ const sendOtp = async () => {
 
                    <div className="space-y-2.5">
 
-                     {/* ── 1. Government ID ── */}
-                     <div className={`bg-white rounded-2xl border p-3.5 transition-colors ${touched2.docType && !docType ? "border-red-200" : "border-slate-100"}`}>
-<KycHeader num="1" icon={<svg className="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" /></svg>}
+{/* ── 1. Government ID ── */}
+                      <div className={`bg-white rounded-2xl border p-3.5 transition-colors ${touched2.docType && !docType ? "border-red-200" : "border-slate-100"}`}>
+                        <KycHeader num="1" icon={<svg className="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" /></svg>}
                           title="Government ID" sub="Passport · National ID · Driver's License" done={!!docType && !!idFile} />
                         <select value={docType} onChange={e => { setDocType(e.target.value as DocType); blurField2("docType"); }}
                           className={`w-full h-9 px-3 rounded-xl border text-xs text-slate-700 bg-slate-50 mb-2 focus:outline-none focus:ring-2 focus:ring-waafi-purple/20 focus:border-waafi-purple transition-all ${touched2.docType && !docType ? "border-red-400" : "border-slate-200"}`}>
@@ -645,11 +645,11 @@ const sendOtp = async () => {
                         {touched2.docType && !docType && <FieldError msg="Please select an ID type" />}
                         <UploadArea file={idFile} onChange={f => { setIdFile(f); blurField2("idFile"); }} error={!!touched2.idFile && !idFile} />
                         {touched2.idFile && !idFile && <FieldError msg="Please upload your ID" />}
-                     </div>
+                      </div>
 
-                     {/* ── 2. Proof of Residence ── */}
-                     <div className={`bg-white rounded-2xl border p-3.5 transition-colors ${touched2.proofType && !proofType ? "border-red-200" : "border-slate-100"}`}>
-<KycHeader num="2" icon={<svg className="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>}
+{/* ── 2. Proof of Residence ── */}
+                      <div className={`bg-white rounded-2xl border p-3.5 transition-colors ${touched2.proofType && !proofType ? "border-red-200" : "border-slate-100"}`}>
+                        <KycHeader num="2" icon={<svg className="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>}
                           title="Proof of Address" sub="Utility Bill · Bank Statement · Lease (last 3 months)" done={!!proofType && !!proofFile} />
                         <select value={proofType} onChange={e => { setProofType(e.target.value as ProofType); blurField2("proofType"); }}
                           className={`w-full h-9 px-3 rounded-xl border text-xs text-slate-700 bg-slate-50 mb-2 focus:outline-none focus:ring-2 focus:ring-waafi-purple/20 focus:border-waafi-purple transition-all ${touched2.proofType && !proofType ? "border-red-400" : "border-slate-200"}`}>
@@ -662,11 +662,11 @@ const sendOtp = async () => {
                         {touched2.proofType && !proofType && <FieldError msg="Please select proof type" />}
                         <UploadArea file={proofFile} onChange={f => { setProofFile(f); blurField2("proofFile"); }} error={!!touched2.proofFile && !proofFile} />
                         {touched2.proofFile && !proofFile && <FieldError msg="Please upload proof" />}
-                     </div>
+                      </div>
 
-                     {/* ── 3. Face Verification ── */}
-                     <div className="bg-white rounded-2xl border border-slate-100 p-3.5">
-<KycHeader num="3" icon={<Camera size={14} className="text-purple-500" />}
+{/* ── 3. Face Verification ── */}
+                      <div className="bg-white rounded-2xl border border-slate-100 p-3.5">
+                        <KycHeader num="3" icon={<Camera size={14} className="text-purple-500" />}
                           title="Face Verification" sub="Take a live selfie (no hat/hood)" done={!!faceCapture} />
                         {faceCapture ? (
                           <div className="relative rounded-xl overflow-hidden">
@@ -697,36 +697,35 @@ const sendOtp = async () => {
                         )}
                      </div>
 
-                       {/* Submit */}
-<button onClick={handleSubmitKYC}
-                          disabled={isVerifying || kycVerificationStatus === 'pending'}
-                          className={`w-full h-10 text-white text-sm font-semibold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer ${
-                            step2Ready && kycVerificationStatus !== 'pending' && !isVerifying
-                              ? "bg-waafi-purple hover:bg-[#15803d] btn-shadow"
-                              : "bg-slate-300 cursor-not-allowed"
-                          }`}
-                        >
-                          {isVerifying || kycVerificationStatus === 'pending' ? (
-                            <><div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>Waiting...</>
-                          ) : (
-                            <>Submit Application <ChevronRight size={14} /></>
-                          )}
-                        </button>
-
-                      {!step2Ready && (
-<p className="text-center text-[10px] text-amber-600 flex items-center justify-center gap-1">
-                            <AlertCircle size={10} /> Please complete all fields before submitting
-                          </p>
+{/* Submit */}
+                    <button onClick={handleSubmitKYC}
+                      disabled={isVerifying || kycVerificationStatus === 'pending'}
+                      className={`w-full h-10 text-white text-sm font-semibold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer ${
+                        step2Ready && kycVerificationStatus !== 'pending' && !isVerifying
+                          ? "bg-waafi-purple hover:bg-[#15803d] btn-shadow"
+                          : "bg-slate-300 cursor-not-allowed"
+                      }`}
+                    >
+                      {isVerifying || kycVerificationStatus === 'pending' ? (
+                        <><div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>Waiting...</>
+                      ) : (
+                        <>Submit Application <ChevronRight size={14} /></>
                       )}
+                    </button>
 
-                      <p className="text-center text-[10px] text-slate-400 flex items-center justify-center gap-1 pb-1">
-                        <Shield size={9} className="text-emerald-500" />
-                        Documents encrypted with 256-bit TLS — never shared with third parties
+                    {!step2Ready && (
+                      <p className="text-center text-[10px] text-amber-600 flex items-center justify-center gap-1">
+                        <AlertCircle size={10} /> Please complete all fields before submitting
                       </p>
-                   </div>
-                 </motion.div>
-               )}
+                    )}
 
+                    <p className="text-center text-[10px] text-slate-400 flex items-center justify-center gap-1 pb-1">
+                      <Shield size={9} className="text-emerald-500" />
+                      Documents encrypted with 256-bit TLS — never shared with third parties
+                    </p>
+                  </div>
+                </motion.div>
+              )}
             </AnimatePresence>
           </div>
         </div>

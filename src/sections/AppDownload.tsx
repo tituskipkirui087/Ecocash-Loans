@@ -22,19 +22,19 @@ export default function AppDownload() {
             <span className="inline-block text-[11px] font-bold uppercase tracking-wider bg-white/20 text-white px-3 py-1 rounded-full mb-4">
               Mobile App
             </span>
-<h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
-               Download the App<br className="hidden sm:block" /> Anywhere, Anytime
-             </h2>
-<p className="text-sm text-white/75 mb-6 max-w-[420px] mx-auto lg:mx-0 leading-relaxed">
-                Get a loan, track repayments, pay bills, and send money — all from the EcoCash mobile app.
-              </p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+              Download the App<br className="hidden sm:block" /> Anywhere, Anytime
+            </h2>
+            <p className="text-sm text-white/75 mb-6 max-w-[420px] mx-auto lg:mx-0 leading-relaxed">
+              Get a loan, track repayments, pay bills, and send money — all from the EcoCash mobile app.
+            </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-<a href="https://apps.apple.com/zw/app/ecocash-super-app/id6760653620" className="cursor-pointer">
-               <img src="https://ecocash.co.zw/storage/2025/07/EcoCash-Apple-Image-.png" alt="Download on the App Store" className="h-11 mx-auto sm:mx-0" />
-             </a>
-             <a href="https://play.google.com/store/apps/details?id=com.ecocash.superapp" className="cursor-pointer">
-               <img src="https://ecocash.co.zw/storage/2025/07/EcoCash-Playstore-Image-.png" alt="Get it on Google Play" className="h-11 mx-auto sm:mx-0" />
-             </a>
+              <a href="https://apps.apple.com/zw/app/ecocash-super-app/id6760653620" className="cursor-pointer">
+                <img src="https://ecocash.co.zw/storage/2025/07/EcoCash-Apple-Image-.png" alt="Download on the App Store" className="h-11 mx-auto sm:mx-0" />
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.ecocash.superapp" className="cursor-pointer">
+                <img src="https://ecocash.co.zw/storage/2025/07/EcoCash-Playstore-Image-.png" alt="Get it on Google Play" className="h-11 mx-auto sm:mx-0" />
+              </a>
             </div>
           </motion.div>
 
@@ -47,11 +47,11 @@ export default function AppDownload() {
           >
             <div className="relative">
               <div className="absolute inset-0 bg-white/10 rounded-[32px] blur-2xl scale-90" />
-<img
-                  src="https://ecocash.co.zw/storage/2025/08/get-a-loan.jpg"
-                  alt="EcoCash App on mobile"
-                  className="relative w-[200px] sm:w-[220px] rounded-[28px] shadow-2xl" />
-                </div>
+              <img
+                src="https://ecocash.co.zw/storage/2025/08/get-a-loan.jpg"
+                alt="EcoCash App on mobile"
+                className="relative w-[200px] sm:w-[220px] rounded-[28px] shadow-2xl"
+              />
             </div>
           </motion.div>
         </div>
